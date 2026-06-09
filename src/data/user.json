@@ -1,0 +1,36 @@
+{
+ "books": [
+    {
+      "id": "1098127463",
+      "title": "Security as Code",
+      "subtitle": "DevSecOps Patterns with AWS",
+      "authors": "BK Sarthak Das, Virginia Chu",
+      "image": "https://www.dbooks.org/img/books/1098127463s.jpg",
+      "url": "https://www.dbooks.org/security-as-code-1098127463/"
+    },
+    {
+      "id": "1805112015",
+      "title": "Financing Investment in Times of High Public Debt",
+      "subtitle": "2023 European Public Investment Outlook",
+      "authors": "Floriana Cerniglia, Francesco Saraceno, Andrew Watt",
+      "image": "https://www.dbooks.org/img/books/1805112015s.jpg",
+      "url": "https://www.dbooks.org/financing-investment-in-times-of-high-public-debt-1805112015/"
+    },
+    {
+      "id": "164200233X",
+      "title": "ASP.NET Core 6 Succinctly",
+      "subtitle": "",
+      "authors": "Dirk Strauss",
+      "image": "https://www.dbooks.org/img/books/164200233Xs.jpg",
+      "url": "https://www.dbooks.org/aspnet-core-6-succinctly-164200233x/"
+    },
+    {
+      "id": "199013209X",
+      "title": "Engineering Systems Dynamics, Modelling, Simulation, and Design",
+      "subtitle": "Lagrangian and Bond Graph Methods",
+      "authors": "Mehrzad Tabatabaian",
+      "image": "https://www.dbooks.org/img/books/199013209Xs.jpg",
+      "url": "https://www.dbooks.org/engineering-systems-dynamics-modelling-simulation-and-design-199013209x/"
+    }
+  ]
+}
